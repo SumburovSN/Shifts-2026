@@ -45,6 +45,8 @@ baseline-модель (Logistic Regression);
 
 📊 Данные
 
+!csv файлы здесь: https://drive.google.com/drive/folders/1B8oObPiWMzbnvihodze71Vjv-N4nbpxU
+
 Train — содержит целевую переменную TARGET
 
 Test — hold-out датасет без таргета
