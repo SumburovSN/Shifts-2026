@@ -204,3 +204,5 @@ CatBoost даёт стабильный и воспроизводимый при�
 отбор признаков без leakage;
 
 более тонкая настройка CatBoost.
+
+Ссылка на соревнование: https://www.codabench.org/competitions/12921/
